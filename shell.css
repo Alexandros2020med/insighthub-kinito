@@ -1,0 +1,20 @@
+/* Κέλυφος: οθόνες ξεκλειδώματος / πρώτης ρύθμισης. Οι υπόλοιπες οθόνες έχουν το δικό τους CSS μέσα στο αρχείο δεδομένων. */
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;-webkit-text-size-adjust:100%}
+body{font-family:Inter,"Segoe UI",Roboto,system-ui,-apple-system,sans-serif;background:#e9e9ec;color:#17171a}
+[hidden]{display:none!important}
+.sh-dark{min-height:100vh;min-height:100dvh;background:#26262b;color:#f4f4f5;display:flex;flex-direction:column;justify-content:space-between;padding:64px 28px max(32px,env(safe-area-inset-bottom));gap:32px}
+.sh-top{display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center}
+.sh-logo{width:72px;height:72px;border-radius:24px;background:#f2e14c;display:flex;align-items:center;justify-content:center}
+.sh-top h1{margin:0;font-size:28px;font-weight:700;letter-spacing:-.5px}
+.sh-top p{margin:0;font-size:14.5px;line-height:1.5;color:#b4b4bc;max-width:300px}
+.sh-form{display:flex;flex-direction:column;gap:14px;width:100%;max-width:420px;margin:0 auto}
+.sh-form label{display:flex;flex-direction:column;gap:8px;font-size:13.5px;color:#b4b4bc}
+.sh-form input[type=password]{height:52px;border-radius:16px;border:1px solid #44444b;background:#1c1c20;color:#f4f4f5;font-size:18px;padding:0 16px;outline:0}
+.sh-form input[type=password]:focus{border-color:#f2e14c}
+.sh-file{position:relative;height:52px;border-radius:16px;border:1.5px dashed #6a6a72;display:flex!important;align-items:center;justify-content:center;flex-direction:row!important;color:#f4f4f5!important;font-size:14.5px!important;font-weight:600}
+.sh-file input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.sh-btn{height:54px;border-radius:27px;border:0;background:#f2e14c;color:#17171a;font-size:16px;font-weight:700;font-family:inherit;cursor:pointer}
+.sh-btn:disabled{opacity:.6}
+.sh-msg{margin:0;min-height:20px;text-align:center;font-size:14px;color:#ffd2d6}
+.sh-small{margin:0;text-align:center;font-size:12.5px;line-height:1.5;color:#b4b4bc}
