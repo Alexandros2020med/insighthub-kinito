@@ -1,6 +1,6 @@
 // Service worker: κρατά τα αρχεία της εφαρμογής ώστε να ανοίγει χωρίς σύνδεση.
 // Δεν κρατά ποτέ δεδομένα (αυτά είναι κρυπτογραφημένα στο IndexedDB).
-const CACHE = "ih-shell-1.0.0";
+const CACHE = "ih-shell-1.1.0";
 const FILES = ["./", "index.html", "shell.js", "shell.css", "config.js", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", (e) => {
